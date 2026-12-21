@@ -23,7 +23,7 @@ de coisas que já custaram tempo).
 
 ## 1 de outubro — ESTADO ACTUAL, PARA QUEM PEGAR NISTO A SEGUIR
 
-**Preview v4.15 · Calculadores v4.44**, as duas no ar. As secções mais abaixo
+**Preview v4.17 · Calculadores v4.44**, as duas no ar. As secções mais abaixo
 nesta página pararam a 14 de setembro: o que está escrito aqui é mais recente
 do que tudo o que vem depois.
 
